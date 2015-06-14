@@ -4,7 +4,7 @@ Detailed static view on the contents of the Extras Bridge design
 ![](http://gadgets.kbac70.googlepages.com/skype.extras.bridge.classes.jpg)
 
 ##Details
-  * [COMSkypePlugin class](http://bridge-for-skype-extras.googlecode.com/svn/trunk/SkypeExtrasBridge/CSkypePluginB.h)
+  * [COMSkypePlugin class](https://github.com/kbac70/bridge-for-skype-extras/blob/master/SkypeExtrasBridge/CSkypePluginB.h)
   * [SkypeBridge class](https://github.com/kbac70/bridge-for-skype-extras/blob/master/SkypeExtrasBridge/SkypeBridge.h)
   * [PipePumpingThread class](https://github.com/kbac70/bridge-for-skype-extras/blob/master/SkypeExtrasBridge/PipePumpingThread.h)
   * [DotNetCheck class](https://github.com/kbac70/bridge-for-skype-extras/blob/master/SkypeExtrasBridge/DotNetCheck.h)
