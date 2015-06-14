@@ -6,7 +6,7 @@ Well, this is to help .NET guys to develop plugins for Skype. As there is no off
 
 ###I am a VB programmer, why would I deal with the bridge?
 
-The important stuff about the .NET framework is that, there always has to be a single (master) application domain. Skype so far, does not host any of the .NET framework components. Therefore if you load your .NET plugin into the SkypePM process' space, it will remain there until the SkypePM restarts. The bridge infrastructure spawns the [ArchitectureOverview ExtrasHost process], which acts as the host not only for the plugin but also for the .NET framework. As you can see now, the bridge can easily unload both host and .NET plugin, by simply asking the host to terminate.
+The important stuff about the .NET framework is that, there always has to be a single (master) application domain. Skype so far, does not host any of the .NET framework components. Therefore if you load your .NET plugin into the SkypePM process' space, it will remain there until the SkypePM restarts. The bridge infrastructure spawns the extras host process as per [[ArchitectureOverview]], which acts as the host not only for the plugin but also for the .NET framework. As you can see now, the bridge can easily unload both host and .NET plugin, by simply asking the host to terminate.
 
 
 ###What happens if the Skype user who installed .NET plugin does not have .NET installed?
@@ -36,7 +36,7 @@ If you require other dependencies you need to load them yourself.
 PluginB is a dll which is hosted by the Skype Plugin Manager. If you want to contribute your entry points (like menu items etc.), you can simply instantiate Skype via its COM interfaces, within implementation of the [Open](https://github.com/kbac70/bridge-for-skype-extras/blob/master/SkypeExtensionUtils/ISkypePluginB.cs) method.
 
 ###What is the Extras.Utils.dll?
-It is a library I have committed to hold some global utility classes and interface definitions. This help with dependency management as the [ArchitectureOverview](Architecture) points out.
+It is a library I have committed to hold some global utility classes and interface definitions. This help with dependency management as the [[ArchitectureOverview]] points out.
 
 
 ###The .NET plugin does not expose all interfaces?
