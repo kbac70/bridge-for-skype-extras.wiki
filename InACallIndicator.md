@@ -1,4 +1,5 @@
-Description of the sample plugin
+Description of the sample plugin registered with Skype
+> Please note - this plugin is no longer supported due to changes in the Skype services
 
 # Introduction
 The In A Call Plugin is a little .NET 2.0, Windows based utility, which by controlling mood-text and/or user-status, lets other Skype users know when you are making or receiving a call.
@@ -13,5 +14,3 @@ The In A Call Plugin is a little .NET 2.0, Windows based utility, which by contr
 
 ## Technicalities
   * ArchitectureOverview
-
-> Please note - this plugin is no longer supported due to changes in the Skype services
