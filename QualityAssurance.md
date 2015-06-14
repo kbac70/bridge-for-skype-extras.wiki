@@ -15,4 +15,4 @@ This page discusses the quality assurance aspect of the project
   * [Unit tests for Bridge](http://bridge-for-skype-extras.googlecode.com/svn/trunk/SkypeExtrasBridge)
 
 ## Bugs
-Raise issues [here](http://code.google.com/p/bridge-for-skype-extras/issues/list)
+  * Raise issues [here](https://github.com/kbac70/bridge-for-skype-extras/issues)
