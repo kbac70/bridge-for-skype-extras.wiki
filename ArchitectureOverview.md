@@ -24,12 +24,12 @@ The Extras Bridge dynamically linked library is being registered with Skype as a
 
 ## More UML Diagrams 
 ### Static Views
-  * ExtrasBridgeClassDiagram
-  * ExtrasHostClassDiagram
+  * [[ExtrasBridgeClassDiagram]]
+  * [[ExtrasHostClassDiagram]]
 
 ### Dynamic views
-  * EnsureDllLoadedSequence
-  * OpenPluginSeqence
-  * SyncWriteSequence
-  * ShutdownSequence
+  * [[EnsureDllLoadedSequence]]
+  * [[OpenPluginSeqence]]
+  * [[SyncWriteSequence]]
+  * [[ShutdownSequence]]
   
