@@ -4,4 +4,5 @@ To learn more check out:
 * [[ArchitectureOverview]]
 * [[UseCases]]
 * [[DevelopmentEnvironment]]
+* Sample plugin [[InACallIndicator]]
 * [[QandA]]
