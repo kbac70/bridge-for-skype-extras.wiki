@@ -1,5 +1,3 @@
-Summary Page describing the architecture of the project
-
 #Introduction
 
 The project comprises of several components:
