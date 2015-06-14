@@ -4,7 +4,7 @@ Sequence Diagram for opening plugin calls
 ![](http://gadgets.kbac70.googlepages.com/skype.extras.seq.openplugin.jpg)
 
 ##See also
-  * EnsureDllLoadedSequence
-  * SyncWriteSequence
-  * ShutdownSequence
-  * ArchitectureOverview 
+  * [[EnsureDllLoadedSequence]]
+  * [[SyncWriteSequence]]
+  * [[ShutdownSequence]]
+  * [[ArchitectureOverview]] 
